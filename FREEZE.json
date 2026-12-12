@@ -1,0 +1,14 @@
+{
+  "PROTOCOL.md": "bba9b393334327d467e21e80b9da9ebf91c3083eb8f70badb2609dc93ceafbcd",
+  "requirements.txt": "240134a13ef15feb19f7f2ac4b7e3dcbb6dc0f452c3383701cb87105acdabbbf",
+  "study/released_functions.py": "279fc5822376fbb2ceaeaa92a8ef9fe5437fa3e330e00f1432e2ed51a37c88af",
+  "study/run.py": "265962cf183801fc5b00c75d358bd558c30ce3e0654053781374087ce8566fe0",
+  "study/alternative.py": "806ed0a0b3376147e510f6a83e653a20bcebb6037a43eb098873046b1e6a913a",
+  "study/validate.py": "46d0891244fb541f27a3dbe55cfc4058576d06925277e8924dcc679cab0e3c09",
+  "study/analyze.py": "cefb7ecf07364d1a5586016c3299e81e9b7e8a1c9804023bda84a891333be2c5",
+  "inputs/Cobalt_Sankey_data.csv": "d1c19ebd0f030ed0dd548f155306b485b03625213e291269aa408cb056cc9e2f",
+  "inputs/Lithium_Sankey_data.csv": "c34c227dff9db5beebe6f5aecced19fe4ceb0f7e4835fcbac265c144451e60f2",
+  "inputs/Nickel_Sankey_data.csv": "28ad7bc964d9f76f07cbf55c9378f9965533d9d2abc45a4317aae2e58aaed58c",
+  "inputs/Manganese_Sankey_data.csv": "d0c963c0bbd0f6e9c11a01b9089da77ea95cb7eacc518de011f6d8a5c199b4e0",
+  "inputs/manifest.json": "4f0f293e21b7f4ca1429d4da810c62cf76eac23c985e64db9d84002287e8033f"
+}
