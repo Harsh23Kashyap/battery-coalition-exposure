@@ -1,0 +1,35 @@
+{
+  "source_commit": "6fbf2a5697dbcb027572f294657c029ea176b39f",
+  "files": [
+    {
+      "material": "Lithium",
+      "path": "inputs/Lithium_Sankey_data.csv",
+      "sha256": "c34c227dff9db5beebe6f5aecced19fe4ceb0f7e4835fcbac265c144451e60f2"
+    },
+    {
+      "material": "Cobalt",
+      "path": "inputs/Cobalt_Sankey_data.csv",
+      "sha256": "d1c19ebd0f030ed0dd548f155306b485b03625213e291269aa408cb056cc9e2f"
+    },
+    {
+      "material": "Nickel",
+      "path": "inputs/Nickel_Sankey_data.csv",
+      "sha256": "28ad7bc964d9f76f07cbf55c9378f9965533d9d2abc45a4317aae2e58aaed58c"
+    },
+    {
+      "material": "Manganese",
+      "path": "inputs/Manganese_Sankey_data.csv",
+      "sha256": "d0c963c0bbd0f6e9c11a01b9089da77ea95cb7eacc518de011f6d8a5c199b4e0"
+    }
+  ],
+  "countries": [
+    "China",
+    "Russian Federation",
+    "Congo, Democratic Republic of the",
+    "South Africa",
+    "Australia",
+    "Japan",
+    "Korea, Republic of",
+    "United States of America"
+  ]
+}
