@@ -1,0 +1,5 @@
+inputs/*.csv -text
+website/fonts/**/OFL.txt -text
+UPSTREAM_LICENSE.txt -text
+website/UPSTREAM_LICENSE.txt -text
+results/*.jsonl -text

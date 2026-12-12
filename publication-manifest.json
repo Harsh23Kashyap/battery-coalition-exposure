@@ -1,0 +1,21 @@
+{
+  "runtime_files": {
+    "UPSTREAM_LICENSE.txt": "71f441026d4150c26cd9827d37940dba5acf01c561e87059eaa882de82e50a38",
+    "app.mjs": "f63764ccf5c6952e5096bb1e3cde5e08042162f1338b5389e3d2b980a85b198c",
+    "engine.mjs": "908bfedb361d8575012321868d2eca347c977e1aaf06d8b2d9e470b1a6b10994",
+    "fonts/chivo/OFL.txt": "c9b69fa18c372df2b187b49efc57b1ea643b86a938e5af32f6b5a7af1017c891",
+    "fonts/chivo/SOURCE.txt": "8d41537086dfd394f4b76b6b238680fb298a18c3c21122885e744e6fb5f08810",
+    "fonts/chivo/chivo-italic-100-900-latin.woff2": "aa6327d94b61594d916c48c488d48b30b6aef3ebeb73aa4bd579825ad8c5e84f",
+    "fonts/chivo/chivo-normal-100-900-latin.woff2": "4b1f32027ce991997893f63a6b3bfd6ed887f1628b7baa2d3390d86bc67f6e28",
+    "fonts/chivo/font-face.css": "9daaa6dc8e64ae98c445c42ce42af490783b549b15c73783b74c4c954a9e0013",
+    "fonts/newsreader/OFL.txt": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8",
+    "fonts/newsreader/SOURCE.txt": "ac6e329920f5b97f3f37471efacc5e1d8ee56b77ee478a027d4f342bdd28b140",
+    "fonts/newsreader/font-face.css": "33f8a5b9abfe94478e4c37cf7d19290beaa9dbb00f9018f19e48a1163ee18582",
+    "fonts/newsreader/newsreader-italic-200-800-latin.woff2": "a99fb127682b9af538780d21420037452197b0d37dfd273eb108f8a3665d5501",
+    "fonts/newsreader/newsreader-normal-200-800-latin.woff2": "01817351be3edfc1714fe6d60ddea6a22a169a5ebd033b50c7f9495e5d9c386a",
+    "index.html": "97b1eecd6d53a62010b12c58166fea9b863ab1fe756135b2c6c4522c7025750f",
+    "index.json": "1b452c3915532f44323a378c629ec743917a3d8ddbca753701fb0c7a468c0ee3",
+    "study.json.gz": "b383d9281462a63c89c56ab4efaf44c3914cef85da50906ab21ad3839c5f3a45",
+    "style.css": "08353660910786b1b9cc80c3452a4be46d2bb2db3c67e5b28f33a3ad274161f8"
+  }
+}

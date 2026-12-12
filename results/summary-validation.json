@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "games": 10,
+  "source_games": 8,
+  "separately_labelled_stage_games": 2,
+  "conditional_application_allocations": 2560,
+  "permutations": 1096010,
+  "summary_sha256": "eae71e8010d3af121da6020d11c038563cfd1187efb233a059f4f6b7c910ce6c"
+}

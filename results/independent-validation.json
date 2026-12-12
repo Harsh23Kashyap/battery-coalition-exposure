@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "source_cells": 5120,
+  "alternative_cells": 1280,
+  "max_fraction_error": 4.440892098500626e-16,
+  "max_certificate_fraction_residuals": {
+    "capacity_residual": 2.7755575615628914e-17,
+    "conservation_residual": 1.1102230246251565e-16,
+    "cut_gap": 2.220446049250313e-16
+  },
+  "first_rows_sha256": "886da51f00eaf55fdf170bfed22b9b93d64551d27e84356e0ddaef75ba49d5db",
+  "certificate_rows": 6400
+}

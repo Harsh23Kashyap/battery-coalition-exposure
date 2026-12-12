@@ -1,6 +1,6 @@
 # Battery supply-chain exposure: reading notes
 
-These are pre-execution notes. No new vulnerability result has been calculated.
+These notes preserve the pre-execution reading snapshot at commit `7744d6c`. The study is now complete; see [FINDINGS.md](FINDINGS.md) for actual results. Statements below about the proposed extension refer to that earlier snapshot.
 
 The original study maps2020mining, refining, trade and cathode production for lithium, cobalt, nickel and manganese. Its country-based vulnerability index asks what fraction of end-cathode material could involve a selected country or country group across the chain. Four different assumptions treat unobserved internal routing, missing trade and indirect trade. The proportional value can lie outside the known-trade-only minimum/maximum range because missing trade is treated differently; these are distinct cases, not a confidence interval around one estimate.
 
