@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "cells": 6400,
+  "expected": 6400,
+  "seconds": 171.40138912200928,
+  "python": "3.11.14",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "rows_sha256": "886da51f00eaf55fdf170bfed22b9b93d64551d27e84356e0ddaef75ba49d5db"
+}
