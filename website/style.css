@@ -10,3 +10,9 @@ html[data-large-text] #countries{grid-template-columns:repeat(auto-fit,minmax(mi
 @media(max-width:720px){.joint>strong{font-size:clamp(2.5rem,17vw,4.8rem)}.opening-figure .bar-label{font-size:20px}.opening-figure .bar-value{font-size:24px}}
 #network[data-playing] .network-edge.selected{stroke-dasharray:8 5;animation:network-flow .8s linear 1}
 @keyframes network-flow{to{stroke-dashoffset:-26}}
+
+.section-head h2, .attribution h3 { overflow-wrap: anywhere; }
+@media (max-width: 680px) {
+  .allocation-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) max-content; }
+  .allocation-row > :first-child { overflow-wrap: anywhere; }
+}
